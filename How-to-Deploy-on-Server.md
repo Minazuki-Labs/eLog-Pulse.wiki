@@ -250,7 +250,7 @@ sudo systemctl status nginx
 
 ---
 
-### Step 7: Secure with SSL (Optional but Recommended)
+## Step 7: Secure with SSL (Optional but Recommended)
 
 Install Certbot to secure your application with a free Let's Encrypt SSL certificate:
 
