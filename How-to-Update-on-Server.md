@@ -9,7 +9,7 @@ Follow these steps to update your server with the latest code from GitHub.
 ### 1. Fetch from GitHub
 
 ```bash
-git fetch origin
+git pull origin
 ```
 
 > [!WARNING]
