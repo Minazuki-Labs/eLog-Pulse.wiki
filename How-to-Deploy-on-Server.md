@@ -117,6 +117,11 @@ export DB_HOST=127.0.0.1
 export DB_USERNAME=<your_db_user>
 export DB_PASSWORD=<your_db_password>
 export DB_NAME=<your_db_name>
+export SMTP_ADDRESS="<your_email>"
+export SMTP_PORT="<your_port>"
+export SMTP_DOMAIN="<your_domain>"
+export SMTP_USERNAME="<your_mailer_username>"
+export SMTP_PASSWORD="<your_mailer_password>"
 ```
 
 6. **Save, exit, and reload your shell:**
@@ -165,6 +170,11 @@ WorkingDirectory=<path_to_the_repo>
 Environment=RAILS_ENV=production
 Environment=RACK_ENV=production
 Environment=SECRET_KEY_BASE=<your_secret_key>
+Environment=SMTP_ADDRESS=<your_email>
+Environment=SMTP_PORT=4<your_port>
+Environment=SMTP_DOMAIN=<your_domain>
+Environment=SMTP_USERNAME=<your_mailer_username>
+Environment=SMTP_PASSWORD=<your_mailer_password>
 ExecStart=/home/deploy/.rbenv/shims/bundle exec puma -C config/puma.rb
 Restart=always
 RestartSec=10
