@@ -136,7 +136,10 @@ bundle exec rails c
 ```
 
 9. **Create Admin Account:**
+```ruby
 User.create!(username: "admin", name: "Admin", password: "<password>", password_confirmation: "<password>", role: :admin)
+AppConfig.group_email = "<your_group_email>"
+```
 
 ---
 
