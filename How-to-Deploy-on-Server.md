@@ -16,6 +16,9 @@ sudo apt update && sudo apt upgrade -y
 Install essential build tools, Git, curl, and Node.js/Yarn:
 ```bash
 sudo apt install -y curl g++ make git libpq-dev libssl-dev libreadline-dev zlib1g-dev libyaml-dev libsqlite3-dev
+
+curl -fsSL https://deb.nodesource.com/setup_lts.x | bash -
+apt-get install -y nodejs
 ```
 
 ---
