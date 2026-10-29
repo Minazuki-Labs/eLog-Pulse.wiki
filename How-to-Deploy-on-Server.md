@@ -15,10 +15,54 @@ sudo apt update && sudo apt upgrade -y
 
 Install essential build tools, Git, curl, and Node.js/Yarn:
 ```bash
-sudo apt install -y autoconf bison patch rustc curl g++ make git libpq-dev libssl-dev libreadline-dev zlib1g-dev libffi-dev libyaml-dev libgdbm-dev libasio-dev libxml2-dev libxslt1-dev libsqlite3-dev
+# 1. Update package lists and install essential build tools, libraries, and Git
+sudo apt-get update && sudo apt-get install -y \
+  autoconf \
+  bison \
+  patch \
+  rustc \
+  curl \
+  g++ \
+  make \
+  git \
+  libpq-dev \
+  libssl-dev \
+  libreadline-dev \
+  zlib1g-dev \
+  libnspr4 \
+  libnss3 \
+  libffi-dev \
+  libyaml-dev \
+  libgdbm-dev \
+  libasio-dev \
+  libxml2-dev \
+  libxslt1-dev \
+  libsqlite3-dev
 
-curl -fsSL https://deb.nodesource.com/setup_lts.x | bash -
-apt-get install -y nodejs
+# 2. Install headless browser/system dependencies (e.g., for Puppeteer, Playwright, or Chromium)
+sudo apt-get install -y \
+  libnspr4 \
+  libnss3 \
+  libatk1.0-0 \
+  libatk-bridge2.0-0 \
+  libcups2 \
+  libdrm2 \
+  libxkbcommon0 \
+  libxcomposite1 \
+  libxdamage1 \
+  libxfixes3 \
+  libxrandr2 \
+  libgbm1 \
+  libasound2 \
+  libpango-1.0-0 \
+  libcairo2
+
+# 3. Install Node.js (LTS)
+curl -fsSL https://deb.nodesource.com/setup_lts.x | sudo -E bash -
+sudo apt-get install -y nodejs
+
+# 4. Enable Corepack / Install Yarn
+sudo corepack enable
 ```
 
 ---
