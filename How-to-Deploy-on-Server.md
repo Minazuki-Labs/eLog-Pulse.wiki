@@ -15,7 +15,7 @@ sudo apt update && sudo apt upgrade -y
 
 Install essential build tools, Git, curl, and Node.js/Yarn:
 ```bash
-sudo apt install -y curl g++ make git libpq-dev libssl-dev libreadline-dev zlib1g-dev libyaml-dev libsqlite3-dev
+sudo apt install -y autoconf bison patch rustc curl g++ make git libpq-dev libssl-dev libreadline-dev zlib1g-dev libffi-dev libyaml-dev libgdbm-dev libasio-dev libxml2-dev libxslt1-dev libsqlite3-dev
 
 curl -fsSL https://deb.nodesource.com/setup_lts.x | bash -
 apt-get install -y nodejs
@@ -55,12 +55,7 @@ GRANT ALL PRIVILEGES ON DATABASE <your_db_name> TO <your_db_user>;
 
 While you can install Ruby via `apt`, using **rbenv** is recommended to manage Ruby versions cleanly.
 
-1. **Install rbenv & ruby-build dependencies:**
-```bash
-sudo apt install -y autoconf bison patch rustc libssl-dev libreadline-dev zlib1g-dev libffi-dev libyaml-dev libgdbm-dev libasio-dev libxml2-dev libxslt1-dev
-```
-
-2. **Clone rbenv for a deployment user:**
+1. **Clone rbenv for a deployment user:**
 > It's best practice to run your Rails app under a dedicated non-root user, e.g., `deploy`
 ```bash
 # Clone rbenv and ruby-build
@@ -72,14 +67,14 @@ source ~/.bashrc
 git clone https://github.com/rbenv/ruby-build.git ~/.rbenv/plugins/ruby-build
 ```
 
-3. **Install the desired Ruby version:**:
+2. **Install the desired Ruby version:**:
 ```bash
 rbenv install 4.0.2
 rbenv global 4.0.2
 ruby -v
 ```
 
-4. **Install Bundler:**
+3. **Install Bundler:**
 ```bash
 gem install bundler
 ```
