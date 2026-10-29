@@ -269,7 +269,7 @@ Certbot will automatically modify your Nginx configuration to enforce HTTPS. You
 
 ---
 
-## View Puma Log
+## View Server Log
 ```bash
-sudo journalctl -u elog-pulse -f
+tail -f log/production.log
 ```
