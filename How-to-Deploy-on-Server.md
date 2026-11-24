@@ -113,8 +113,8 @@ git clone https://github.com/rbenv/ruby-build.git ~/.rbenv/plugins/ruby-build
 
 2. **Install the desired Ruby version:**:
 ```bash
-rbenv install 4.0.2
-rbenv global 4.0.2
+rbenv install 4.0.10
+rbenv global 4.0.10
 ruby -v
 ```
 
